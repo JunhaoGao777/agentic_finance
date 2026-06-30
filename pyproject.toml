@@ -1,0 +1,17 @@
+[project]
+name = "agentic-finance"
+version = "0.1.0"
+description = "LangGraph & AutoGen orchestration lab for financial document intelligence"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "langgraph>=0.2.0",
+    "langchain-openai>=0.2.0",
+    "langchain-core>=0.3.0",
+    "autogen-agentchat>=0.4.0",
+    "autogen-ext[openai]>=0.4.0",
+    "pydantic>=2.0",
+    "python-dotenv>=1.0",
+]
+
+[tool.uv]
+package = false
